@@ -41,5 +41,3 @@ Welcome to the official wiki for the "Programming with C++" course repository. T
    - **Exceptions in Advanced Concepts:** Handling exceptions in constructors, destructors, class templates, and operator-overloaded functions.
 
 ---
-
-Feel free to click on any of the links to explore detailed information about each unit and its subtopics. This wiki is your go-to resource for understanding and mastering C++ programming. If you have any questions or need further clarification on any topic, please don't hesitate to ask or contribute to the wiki.
